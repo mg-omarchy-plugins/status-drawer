@@ -1,0 +1,14 @@
+{
+  "keepOpen": "Keep the drawer open",
+  "letClose": "Let the drawer close",
+  "switch.recording": "Stop recording",
+  "switch.remote": "Remote session",
+  "switch.remote.detail": "Remote session from %1",
+  "switch.sudo": "Turn off passwordless sudo",
+  "switch.login": "Turn off passwordless login",
+  "switch.reminder": "Reminders",
+  "switch.reminder.detail": "%1",
+  "switch.nightlight": "Turn off night light",
+  "switch.silenced": "Allow notifications",
+  "switch.awake": "Allow sleep and screen lock"
+}

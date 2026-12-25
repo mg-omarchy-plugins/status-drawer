@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "mg.status-drawer",
+  "name": "Status drawer",
+  "version": "0.1.0",
+  "author": "mg",
+  "description": "Status and app icons in a drawer beside the clock, all alike",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Status drawer",
+    "description": "Status and app icons in a drawer, all alike",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "schema": [
+      {
+        "key": "keepOpen",
+        "type": "boolean",
+        "label": "Keep the drawer open",
+        "defaultValue": false
+      }
+    ]
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.tray"
+  }
+}
