@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "mg.status-drawer",
   "name": "Status drawer",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": "mg",
   "description": "Status and app icons in a drawer beside the clock, all alike",
   "kinds": [

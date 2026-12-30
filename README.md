@@ -1,5 +1,7 @@
 # Status drawer
 
+[![Version](https://img.shields.io/github/v/release/mg-omarchy-plugins/status-drawer?label=version)](https://github.com/mg-omarchy-plugins/status-drawer/releases)
+
 Status and app icons in one drawer beside the clock, for
 [Omarchy](https://omarchy.org). An arrow is all that shows until the pointer is
 on it, and then every icon has the same size, brightness and spacing.
@@ -39,6 +41,10 @@ leaves. Click the arrow to keep it open, and again to let it close.
 ```sh
 node --test tests/
 ```
+
+## Versions
+
+The [releases page](https://github.com/mg-omarchy-plugins/status-drawer/releases) says what changed in each version. The middle number goes up for new features, the last one for fixes. `omarchy plugin update mg.status-drawer` brings the newest.
 
 ## License
 
